@@ -86,9 +86,9 @@ int main() {
         return 1;
     }
 
-    // Вывод результата
+    
     if (mode == 2) {
-        // Режим столбика
+      
         std::cout << "\nCalculation in column:\n";
         std::cout << std::setw(10) << std::right << num1 << std::endl;
         std::cout << math << std::setw(9) << std::right << num2 << std::endl;
@@ -96,13 +96,13 @@ int main() {
         std::cout << std::setw(10) << std::right << res << std::endl;
     }
     else {
-        // Обычный режим
+        
         std::cout << "Result: " << num1 << " " << math << " " << num2 << " = " << res << std::endl;
     }
 
-    // Пауза перед завершением
     std::cout << "\nPress Enter to exit...";
     std::cin.get();
 
     return 0;
+
 }
